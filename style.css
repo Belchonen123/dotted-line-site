@@ -1,0 +1,15 @@
+:root{--desk:#ccd5da;--paper:#fff;--ink:#16202b;--soft:#4d5b69;--pen:#1f3fb5;--flag:#ffd43b;--flag-ink:#2b2300;--edge:#b5c1c9}
+@media (prefers-color-scheme:dark){:root{--desk:#1d262e;--paper:#28333d;--ink:#eaf0f4;--soft:#adbac5;--pen:#9db2ff;--edge:#465563}}
+*{box-sizing:border-box}
+html{background:var(--desk);color:var(--ink);font:18px/1.6 "Atkinson Hyperlegible",Verdana,system-ui,sans-serif}
+body{margin:0;padding:clamp(16px,4vw,48px)}
+main{background:var(--paper);max-width:760px;margin:0 auto;padding:clamp(24px,6vw,64px);box-shadow:0 1px 2px rgb(22 32 43/.25),0 8px 24px rgb(22 32 43/.14)}
+h1{font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;margin:.2em 0 .4em}
+h2{font-size:1.25rem;margin:2em 0 .3em}
+p,li{max-width:62ch}
+a{color:var(--pen)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;text-decoration:none;color:var(--ink)}
+.brand img{width:44px;height:44px;border-radius:10px}
+.hero{width:100%;height:auto;border-radius:6px;margin:1em 0}
+.dots{border:0;border-top:4px dotted var(--ink);margin:2.5em 0 1em;opacity:.7}
+small,.soft{color:var(--soft)}
